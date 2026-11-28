@@ -1,12 +1,14 @@
 ## 노진산 · Jinsan Roh
 
-AI·ML 엔지니어 노진산입니다. 모델의 평가 기준을 먼저 정하고 서비스가 실패하는 지점을 기록해 검증합니다.
-한신대학교 컴퓨터공학부 · 2027년 2월 졸업 예정
+AI·데이터 엔지니어 노진산입니다. 한신대학교 컴퓨터공학부 · 2027년 2월 졸업 예정
+
+**ML** &nbsp;모델 평가 설계 · LLM 서빙 · 양자화·경량화 · 로컬 LLM  
+**DE** &nbsp;데이터 매칭·대사 · 이벤트 기록 신뢰성 · 파이프라인 품질 검증
 
 <p>
   <a href="https://jinsan02.github.io"><img src="https://img.shields.io/badge/Portfolio-jinsan02.github.io-111310?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://velog.io/@haribomalibu/posts"><img src="https://img.shields.io/badge/Velog-haribomalibu-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog"></a>
-  <a href="mailto:jinsan.roh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-jinsan.roh.dev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:jinsanroh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-jinsanroh.dev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://safe-night-557.notion.site/3cff066a406780549f81e6ff393adaa5"><img src="https://img.shields.io/badge/Notion-상세_포트폴리오-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion"></a>
 </p>
 
@@ -27,7 +29,7 @@ AI·ML 엔지니어 노진산입니다. 모델의 평가 기준을 먼저 정하
 - `2026.11` [Strata Local LLM](https://github.com/jinsan02/strata-local-llm) — 로컬 코딩 모델 분리 평가 68/90회 통과
 - `2026.11` [다락큐브](https://github.com/encore-ai-campus/mlo-03-p1-team4) — 예약 이벤트 기록 실패 계측·잠금 개선 (팀)
 - `2026.11` [Chicago Food Inspections](https://github.com/encore-ai-campus/mlo-03-p2-team2) — 점검일 기준 인허가 매칭 (팀)
-- `2026.10` Go/No-Go — Matter 자동화 중재 허브·Safety Gate (팀, 비공개)
+- `2026.10` [Go/No-Go](https://github.com/jinsan02/gonogo-aihome) — Matter 자동화 중재 허브·Safety Gate (팀)
 - `2026.08` [KoTokenLab](https://github.com/jinsan02/kotokenlab) — 토큰 30.2% 감소, 한국어 BPB 37.8% 악화를 분리 판정
 - `2026.08` [AI Agent 행동 예측](https://github.com/jinsan02/2026-ai-sw-digital-competition-ai-track) — 4인 팀장, 팀 Macro-F1 0.4358 → 0.7977
 - `2026.08` [AI Door](https://github.com/jinsan02/2026_Korea_Japan_Bridge_ideathon) — 공공문서 사진을 다음 행동으로 안내하는 웹
