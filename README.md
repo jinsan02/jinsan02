@@ -9,7 +9,6 @@ AI·데이터 엔지니어 노진산입니다. 한신대학교 컴퓨터공학�
   <a href="https://jinsan02.github.io"><img src="https://img.shields.io/badge/Portfolio-jinsan02.github.io-111310?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://velog.io/@haribomalibu/posts"><img src="https://img.shields.io/badge/Velog-haribomalibu-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog"></a>
   <a href="mailto:jinsanroh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-jinsanroh.dev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://safe-night-557.notion.site/3cff066a406780549f81e6ff393adaa5"><img src="https://img.shields.io/badge/Notion-상세_포트폴리오-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion"></a>
 </p>
 
 ### Tech Stack
