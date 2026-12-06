@@ -26,7 +26,7 @@ AI·데이터 엔지니어 노진산입니다. 한신대학교 컴퓨터공학�
 
 ### Projects
 
-- `2026.11` [Strata Local LLM](https://github.com/jinsan02/strata-local-llm) — 로컬 코딩 모델 분리 평가 68/90회 통과
+- `2026.11` [Strata Local LLM](https://github.com/jinsan02/strata-local-llm) — 로컬 코딩 모델 분리 평가 65/90회 통과(엄격 채점)
 - `2026.11` [다락큐브](https://github.com/encore-ai-campus/mlo-03-p1-team4) — 예약 이벤트 기록 실패 계측·잠금 개선 (팀)
 - `2026.11` [Chicago Food Inspections](https://github.com/encore-ai-campus/mlo-03-p2-team2) — 점검일 기준 인허가 매칭 (팀)
 - `2026.10` [Go/No-Go](https://github.com/jinsan02/gonogo-aihome) — Matter 자동화 중재 허브·Safety Gate (팀)
