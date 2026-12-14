@@ -29,14 +29,14 @@ AI·데이터 엔지니어 노진산입니다. 한신대학교 컴퓨터공학�
 - `2026.11` [Strata Local LLM](https://github.com/jinsan02/strata-local-llm) — 로컬 코딩 모델 분리 평가 68/90회 통과
 - `2026.11` [다락큐브](https://github.com/encore-ai-campus/mlo-03-p1-team4) — 예약 이벤트 기록 실패 계측·잠금 개선 (팀)
 - `2026.11` [Chicago Food Inspections](https://github.com/encore-ai-campus/mlo-03-p2-team2) — 점검일 기준 인허가 매칭 (팀)
+- `2026.11` [SafeWave](https://github.com/jinsan02/safewave-ai-ambient-monitoring) — WiFi CSI·음향 엣지 AI 캡스톤, 팀 모델 통합·M5 판단 모듈
 - `2026.10` [Go/No-Go](https://github.com/jinsan02/gonogo-aihome) — Matter 자동화 중재 허브·Safety Gate (팀)
 - `2026.08` [KoTokenLab](https://github.com/jinsan02/kotokenlab) — 토큰 30.2% 감소, 한국어 BPB 37.8% 악화를 분리 판정
 - `2026.08` [AI Agent 행동 예측](https://github.com/jinsan02/2026-ai-sw-digital-competition-ai-track) — 4인 팀장, 팀 Macro-F1 0.4358 → 0.7977
 - `2026.08` [AI Door](https://github.com/jinsan02/2026_Korea_Japan_Bridge_ideathon) — 공공문서 사진을 다음 행동으로 안내하는 웹
 - `2026.08` [LG Aimers 9기](https://github.com/jinsan02/lg-aimers-9-hackathon) — 투구 제구 예측, 212위/1,090팀
 - `2026.06` [Qwen LLMOps](https://github.com/jinsan02/qwen-llmops) — 합성 평가 기반 모델 선택과 FastAPI·Redis 서빙
-- `2026` [SafeWave](https://github.com/jinsan02/safewave-ai-ambient-monitoring) — WiFi CSI·음향 엣지 AI 캡스톤, 팀 모델 통합·M5 판단 모듈
-- `2026.02` [LG Aimers 8기](https://github.com/jinsan02/LG_Aimers_2026) — EXAONE 1.2B 양자화, 115등/628팀
+- `2026.02` [LG Aimers 8기](https://github.com/jinsan02/LG_Aimers_2026) — EXAONE 1.2B 양자화, 115등/628팀 (2인 팀)
 
 ### Awards
 
